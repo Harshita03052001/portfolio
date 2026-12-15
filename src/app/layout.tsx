@@ -1,22 +1,15 @@
 import type { Metadata } from "next";
-import { DM_Sans, Fraunces } from "next/font/google";
+import { Newsreader } from "next/font/google";
 import { site } from "@/content";
 import "./globals.css";
 
 const basePath = process.env.GITHUB_PAGES === "true" ? "/portfolio" : "";
 
-const fraunces = Fraunces({
+const newsreader = Newsreader({
   subsets: ["latin"],
   style: ["normal", "italic"],
   display: "swap",
-  variable: "--font-fraunces",
-});
-
-const dm = DM_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  display: "swap",
-  variable: "--font-dm",
+  variable: "--font-newsreader",
 });
 
 export const metadata: Metadata = {
@@ -40,8 +33,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${fraunces.variable} ${dm.variable}`}>
-      <body className="bg-bg font-technical text-ink antialiased">{children}</body>
+    <html lang="en" className={newsreader.variable}>
+      <body className="bg-bg font-editorial antialiased">{children}</body>
     </html>
   );
 }
