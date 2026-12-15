@@ -263,7 +263,7 @@ export const zorra = {
 
 export const researchIntro = {
   title: "Research",
-  sub: "Research sits beside the COGNIA case study as a main part of the work. These studies come from psychology coursework and from a research assistantship. Each note stays with what the study was. Where a course paper covers the same work, Academic writing points back here.",
+  sub: "Research sits beside the COGNIA case study as a main part of the work. These studies come from psychology coursework. Each note stays with what the study was. Where a course paper covers the same work, Academic writing points back here.",
 };
 
 export const research = [
@@ -286,11 +286,6 @@ export const research = [
     title: "Intimacy across cultures",
     detail:
       "A comparative literature review of intimacy in Indian and Western relationships in the 1990s. It looks at differences in intimacy between Indian and Western cultures in that period.",
-  },
-  {
-    title: "Rank theory",
-    detail:
-      "She was a research assistant at the University of Waterloo Psychology Society from May to August 2022. She assisted with research on Rank theory using Python and GitHub, helped develop a beta-testing version of the research, and collected and presented large datasets.",
   },
 ];
 
