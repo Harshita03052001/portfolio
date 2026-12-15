@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[177],{2662:e=>{e.exports={style:{fontFamily:"'Newsreader', 'Newsreader Fallback'"},className:"__className_9a96a8",variable:"__variable_9a96a8"}},3673:()=>{},7379:(e,a,s)=>{Promise.resolve().then(s.t.bind(s,2662,23)),Promise.resolve().then(s.t.bind(s,3673,23))}},e=>{e.O(0,[541,441,255,358],()=>e(e.s=7379)),_N_E=e.O()}]);
