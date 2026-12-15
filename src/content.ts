@@ -4,7 +4,7 @@ export const site = {
   description:
     "Psychology and business at the University of Waterloo. Founder of ZORRA, working at the intersection of human behaviour and artificial intelligence.",
   url: "https://harshita03052001.github.io/portfolio/",
-  email: "harshitamiital@gmail.com",
+  email: "harshitamittal0305@gmail.com",
   linkedin: "https://www.linkedin.com/in/harrshitamittal03",
 };
 
@@ -24,7 +24,7 @@ export const hero = {
   support:
     "Developmental cognitive neuroscience, neuromarketing, consumer psychology, and behavioural science are the fields she studies and practices.",
   primary: { label: "ZORRA", href: "#zorra" },
-  secondary: { label: "Get in touch", href: "mailto:harshitamiital@gmail.com" },
+  secondary: { label: "Get in touch", href: "mailto:harshitamittal0305@gmail.com" },
 };
 
 export const about = {
