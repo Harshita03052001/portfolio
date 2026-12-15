@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #e4ebf0;
+  --ink: #161e2e;
+  --muted: #3a4a5c;
+  --accent: #0c5c70;
+  --highlight: #e3a30f;
+  --mark: #161e2e;
+  --rule: #6d8091;
+  --focus: #0c5c70;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101820;
+    --ink: #e7eef3;
+    --muted: #b7c4d1;
+    --accent: #8fd3de;
+    --highlight: #e3a30f;
+    --mark: #161e2e;
+    --rule: #60788a;
+    --focus: #8fd3de;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-highlight: var(--highlight);
+  --color-mark: var(--mark);
+  --color-rule: var(--rule);
+  --font-editorial: var(--font-fraunces), Georgia, "Iowan Old Style", serif;
+  --font-technical: var(--font-plex), "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  overflow-wrap: break-word;
+}
+
+section[id] {
+  scroll-margin-top: 1.5rem;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: 0;
+  z-index: 10;
+  transform: translateY(-140%);
+  background: var(--bg);
+  color: var(--ink);
+  padding: 0.45rem 0.7rem;
+  font-family: var(--font-plex), "Helvetica Neue", Arial, sans-serif;
+}
+
+.skip:focus {
+  transform: none;
+}
+
+.mark {
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
