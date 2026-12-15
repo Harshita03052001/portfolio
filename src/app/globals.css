@@ -1,26 +1,26 @@
 @import "tailwindcss";
 
 :root {
-  --bg: #e4ebf0;
-  --ink: #161e2e;
-  --muted: #3a4a5c;
-  --accent: #0c5c70;
-  --highlight: #e3a30f;
-  --mark: #161e2e;
-  --rule: #6d8091;
-  --focus: #0c5c70;
+  --bg: #f6f5f8;
+  --ink: #1c1b22;
+  --muted: #3f3c4e;
+  --accent: #4a429e;
+  --violet: #7f77dd;
+  --lavender: #ece8f8;
+  --rule: #b7b0cc;
+  --focus: #4a429e;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #101820;
-    --ink: #e7eef3;
-    --muted: #b7c4d1;
-    --accent: #8fd3de;
-    --highlight: #e3a30f;
-    --mark: #161e2e;
-    --rule: #60788a;
-    --focus: #8fd3de;
+    --bg: #141318;
+    --ink: #f3f1f8;
+    --muted: #c8c4d6;
+    --accent: #c4bef5;
+    --violet: #7f77dd;
+    --lavender: #221f33;
+    --rule: #3d3a4c;
+    --focus: #c4bef5;
   }
 }
 
@@ -29,11 +29,17 @@
   --color-ink: var(--ink);
   --color-muted: var(--muted);
   --color-accent: var(--accent);
-  --color-highlight: var(--highlight);
-  --color-mark: var(--mark);
+  --color-violet: var(--violet);
+  --color-lavender: var(--lavender);
   --color-rule: var(--rule);
   --font-editorial: var(--font-fraunces), Georgia, "Iowan Old Style", serif;
-  --font-technical: var(--font-plex), "Helvetica Neue", Arial, sans-serif;
+  --font-technical: var(--font-dm), "Helvetica Neue", Arial, sans-serif;
+}
+
+.wash {
+  background:
+    radial-gradient(920px 440px at 0% 0%, var(--lavender), transparent 68%),
+    var(--bg);
 }
 
 html {
@@ -55,8 +61,10 @@ body {
   overflow-wrap: break-word;
 }
 
-section[id] {
-  scroll-margin-top: 1.5rem;
+section[id],
+article[id],
+h3[id] {
+  scroll-margin-top: 9rem;
 }
 
 :focus-visible {
@@ -68,19 +76,14 @@ section[id] {
   position: absolute;
   left: 1rem;
   top: 0;
-  z-index: 10;
+  z-index: 20;
   transform: translateY(-140%);
   background: var(--bg);
   color: var(--ink);
   padding: 0.45rem 0.7rem;
-  font-family: var(--font-plex), "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--font-dm), "Helvetica Neue", Arial, sans-serif;
 }
 
 .skip:focus {
   transform: none;
-}
-
-.mark {
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
 }
