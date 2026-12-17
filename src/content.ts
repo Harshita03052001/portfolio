@@ -55,7 +55,7 @@ export const zorra = {
   ],
   company: [
     "ZORRA is an artificial intelligence company at the intersection of human behaviour, behavioural science, consumer psychology, and artificial intelligence. It is building behavioural intelligence systems so businesses can understand motivations, perceptions, preferences, and decision patterns. Careful claims about why people choose matter for AI that acts on human behaviour.",
-    "The initial focus is personal-care and beauty. A longer-term ambition is to carry that work across industries. That wider scope is not a current product. The company is early-stage. The service launch is planned for January 2027. It has not launched, and a demo is not available. From August 2022 to July 2026, Bath & Body Works was where she understood how important knowing your customer is, and where she understood the retail business and the personal-care side of it, domain expertise that informs ZORRA and COGNIA.",
+    "The initial focus is personal care brands and cosmeceutical brands. A longer-term ambition is to carry that work across industries. That wider scope is not a current product. The company is early-stage. The service launch is planned for January 2027. It has not launched, and a demo is not available. From August 2022 to July 2026, Bath & Body Works was where she understood how important knowing your customer is, and where she understood the retail business and the personal-care side of it, domain expertise that informs ZORRA and COGNIA.",
   ],
   nameBefore:
     "COGNIA is a coined name, inspired by Latin roots associated with cognition and knowing, particularly ",
@@ -175,7 +175,7 @@ export const zorra = {
     "A company can see what people do and still miss the choice underneath. Trust, habit, hesitation, and perceived value shape what gets bought. Behavioural intelligence is the attempt to make that choice legible, and then useful for positioning, messaging, and experimentation. COGNIA is being built toward that use. The system that would do it is not finished.",
   ],
   market: [
-    "The initial market is beauty and personal care: skincare, haircare, cosmetics, personal care, and emerging direct-to-consumer brands. The category fits the problem. Trust, identity, routines, ingredient awareness, product perception, perceived value, and emotional motivations all sit close to the purchase. Longer-term expansion across industries is an ambition. It has not happened.",
+    "The initial market is personal care brands and cosmeceutical brands, including skincare, haircare, cosmetics, and emerging direct-to-consumer brands. The category fits the problem. Trust, identity, routines, ingredient awareness, product perception, perceived value, and emotional motivations all sit close to the purchase. Longer-term expansion across industries is an ambition. It has not happened.",
   ],
   founderIntro:
     "This is interdisciplinary product development. Harshita did not independently build production-grade AI models.",
